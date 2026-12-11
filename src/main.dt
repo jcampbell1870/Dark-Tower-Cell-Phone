@@ -1,0 +1,10 @@
+fn main() {
+  print("Dark Tower Mobile OS\n");
+  print("Boot: verified system image\n");
+  print("Boot: starting isolated system services\n");
+  print("Boot: loading touch-first mobile shell\n");
+  print("\n");
+  print("Home | 09:41 | Battery 100%\n");
+  print("Phone   Messages   Browser   Camera\n");
+  print("Swipe up to unlock  |  Emergency call\n");
+}
